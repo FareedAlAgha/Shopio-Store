@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.text-purple{
+    color:#7C3AED;
+}
+
+.btn-purple{
+    background:#7C3AED;
+    color:white;
+}
+
+.btn-purple:hover{
+    background:#6D28D9;
+    color:white;
+}
+
+.hero{
+    background:#F8F5FF;
+}
+
+.product-card{
+    transition:0.3s;
+    border:none;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.product-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.price{
+    color:#7C3AED;
+    font-weight:bold;
+    font-size:22px;
+}
